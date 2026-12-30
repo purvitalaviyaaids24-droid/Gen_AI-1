@@ -3,7 +3,7 @@
 A Gemini-powered Streamlit app with a feedback loop, plus a study of prompting
 techniques and sampling parameters.
 
-**Name:** ______  **GRID:** ______  **Video:** (add link)
+**Name:** Purvi Talaviya  **GRID:** 10173  **Video:** (add link)
 
 ## Setup
 ```bash
@@ -30,9 +30,6 @@ pip install -r requirements.txt
 
 ## Blueprint and Gem / skill outcome
 (Pass/fail from your tests.)
-
-## Screenshots
-(Add images from `screenshots/`.)
 
 ## AI-use declaration
 I used Claude (Anthropic) to generate the starter code, the notebook structure and
