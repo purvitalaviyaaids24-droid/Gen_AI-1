@@ -1,0 +1,13 @@
+model,answer,tokens,seconds
+gemini-3.5-flash-lite,"The flight lands at **02:15** the next day. 
+
+Here is the breakdown:
+* 22:45 + 1 hour = 23:45
+* 23:45 + 2 hours = 01:45 (midnight has passed)
+* 01:45 + 30 minutes = **02:15**",116,1.1
+gemini-3.1-flash-lite,"To find the landing time, you add the flight duration to the departure time:
+
+1.  **Add the hours:** 22:45 + 3 hours = 01:45 (the following day).
+2.  **Add the minutes:** 01:45 + 30 minutes = 02:15.
+
+The flight lands at **02:15** the next day.",121,1.29

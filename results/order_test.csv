@@ -1,0 +1,4 @@
+technique,accuracy,macro_f1,invalid_%,avg_tokens,avg_latency_s,changed_predictions
+few-shot,0.667,0.644,0.0,149.6,2.0,0.0
+few-shot reversed,0.733,0.723,0.0,149.6,2.18,2.0
+few-shot grouped by label,0.767,0.758,0.0,149.6,1.87,3.0

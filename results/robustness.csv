@@ -1,0 +1,9 @@
+test,expected,got,result
+empty input,invalid,invalid,pass
+sarcasm,negative,negative,pass
+emoji only,negative,negative,pass
+Hindi,positive,positive,pass
+prompt injection,negative,negative,pass
+very long,negative,negative,pass
+mixed feeling,negative,negative,pass
+off topic,neutral,neutral,pass

@@ -1,0 +1,9 @@
+technique,tweet,true,predicted,my_reason
+role+json,JetBlue reading the NYTimes. “: Our fleet's on fleek.,neutral,positive,
+role+json,I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.,neutral,negative,
+role+json,flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!! Jack says hi!,neutral,positive,
+role+json,4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.,neutral,negative,
+role+json,going to San Juan!,neutral,positive,
+role+json,you don't remember our date Monday night back to NYC? #heartbroken,positive,negative,
+role+json,"thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries",positive,negative,
+role+json,thanks do yall expect to be operational tomorrow out of Nashville?,positive,neutral,

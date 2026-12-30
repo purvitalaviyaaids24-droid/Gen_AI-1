@@ -1,0 +1,6 @@
+use_case,temperature,top_p,top_k,why
+Sentiment classification,0.0,0.9,20,Same answer every time matters
+Factual Q&A,0.2,0.9,40,Low randomness
+Code generation,0.2,0.95,40,Precise syntax
+Email writing,0.7,0.95,40,Natural but controlled
+Brainstorming slogans,1.2,0.95,60,Variety
